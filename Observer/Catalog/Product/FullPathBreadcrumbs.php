@@ -31,7 +31,7 @@ class FullPathBreadcrumbs implements \Magento\Framework\Event\ObserverInterface
     public function __construct(
         \Magento\Framework\Registry $registry,
         \Magento\Catalog\Api\CategoryRepositoryInterface $categoryRepository,
-        \Magento\Store\Model\StoreManagerInterface $storeManager = null
+        ?\Magento\Store\Model\StoreManagerInterface $storeManager = null
     ) {
         $this->registry=$registry;
         $this->categoryRepository = $categoryRepository;
